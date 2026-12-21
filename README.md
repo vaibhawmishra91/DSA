@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vaibhawmishra91/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/vaibhawmishra91/DSA/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/vaibhawmishra91/DSA/tree/master/0042-trapping-rain-water) |
+| [0051-n-queens](https://github.com/vaibhawmishra91/DSA/tree/master/0051-n-queens) |
 | [0066-plus-one](https://github.com/vaibhawmishra91/DSA/tree/master/0066-plus-one) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/vaibhawmishra91/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/vaibhawmishra91/DSA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/vaibhawmishra91/DSA/tree/master/0051-n-queens) |
 | [0257-binary-tree-paths](https://github.com/vaibhawmishra91/DSA/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/vaibhawmishra91/DSA/tree/master/0401-binary-watch) |
 | [0494-target-sum](https://github.com/vaibhawmishra91/DSA/tree/master/0494-target-sum) |
@@ -618,4 +620,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/vaibhawmishra91/DSA/tree/master/0127-word-ladder) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/vaibhawmishra91/DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
